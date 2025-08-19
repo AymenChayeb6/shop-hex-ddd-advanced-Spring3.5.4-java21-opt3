@@ -1,0 +1,1 @@
+package com.example.shop.application.web.dto; import java.math.BigDecimal; import java.util.UUID; import jakarta.validation.constraints.*; public record ProductDto(UUID id,@NotBlank String name,@NotNull BigDecimal price){}

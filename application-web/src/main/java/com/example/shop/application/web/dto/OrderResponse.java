@@ -1,0 +1,1 @@
+package com.example.shop.application.web.dto; import java.util.*; import java.math.BigDecimal; import java.util.UUID; public record OrderResponse(UUID id,String status, BigDecimal total, java.util.List<Line> items){ public static record Line(String productId,int quantity, BigDecimal unitPrice, BigDecimal lineTotal){} }
